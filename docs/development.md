@@ -19,7 +19,7 @@ behavior from these goals.
 
 ## Local development
 
-Use Go 1.26.8 or later. CI and the container builder use Go 1.27.1.
+Use Go 1.26.8 or later. CI and the container builder use Go 1.27.4.
 Normal API operations require a Mist API token and an organization ID.
 Tests use fake responses and do not need either credential.
 
