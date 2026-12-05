@@ -269,7 +269,7 @@ Code without logging is code without observability.
 The following technology choices are binding for all MistHelper-Go code:
 
 - **Go**: 1.26.8 or newer, as `go.mod` sets. CI and the container
-  builder use Go 1.27.1. No code may target older Go versions.
+  builder use Go 1.27.4. No code may target older Go versions.
 - **mistapi-go**: v0.4.109+ (Thomas Munzer's Go Mist API SDK). This is
   the sole interface to the Juniper Mist Cloud API. Direct HTTP calls
   to Mist endpoints are prohibited when a mistapi-go method exists.

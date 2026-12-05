@@ -4,7 +4,7 @@ Auto-generated from all feature plans. Last updated: [DATE]
 
 ## Active Technologies
 
-- **Go**: 1.26.8+ (CI and the container builder use 1.27.1)
+- **Go**: 1.26.8+ (CI and the container builder use 1.27.4)
 - **mistapi-go**: v0.4.109+ (Thomas Munzer's Go Mist API SDK)
 - **godotenv**: v1.5.1
 - **log/slog**: Go standard library structured logging

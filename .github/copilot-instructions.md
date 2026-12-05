@@ -12,7 +12,7 @@ The executable registers 89 menu entries. Option 26, List Org Inventory, is impl
 
 ## Language and environment
 
-`go.mod` sets the minimum Go version to 1.26.8. CI and the container builder use Go 1.27.1. The module uses `go mod`. Direct dependencies include `mistapi-go` v0.4.109, `godotenv` v1.5.1, and `modernc.org/sqlite` v1.60.1. Use Podman for container examples.
+`go.mod` sets the minimum Go version to 1.26.8. CI and the container builder use Go 1.27.4. The module uses `go mod`. Direct dependencies include `mistapi-go` v0.4.109, `godotenv` v1.5.1, and `modernc.org/sqlite` v1.60.1. Use Podman for container examples.
 
 Run `go mod download` to prepare a new worktree. Copy `.env.example` to `.env` only when you need local credentials. Tests use fake API responses and need no Mist credentials.
 
@@ -65,7 +65,7 @@ The application writes CSV files, the SQLite database, and the SSH host key unde
 
 ## Containers and ports
 
-The production image uses Go 1.27.1 on Alpine 3.24 to build the application. The runtime image uses Alpine 3.24 and runs as the non-root `misthelper` user. `Containerfile` exposes the SSH and HTTP ports.
+The production image uses Go 1.27.4 on Alpine 3.24 to build the application. The runtime image uses Alpine 3.24 and runs as the non-root `misthelper` user. `Containerfile` exposes the SSH and HTTP ports.
 
 | Port | Owner |
 | - | - |
