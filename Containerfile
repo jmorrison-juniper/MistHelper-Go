@@ -24,7 +24,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
     ./cmd/misthelper/
 
 # ── Runtime Stage ────────────────────────────────────────────
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 
 # Install minimal runtime dependencies (no sshd — Go binary is the SSH server)
 RUN apk add --no-cache \
